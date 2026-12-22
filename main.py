@@ -12,7 +12,7 @@ api_key = os.getenv('api_key')
 
 # Getting the channel upload Id
 def get_channel_details(channel_id):
-    youtube = build('youtube', 'v3', developerKey='AIzaSyAyh0L1ib80S1ezQs-onDhAsvH1ZDDUjoI')
+    youtube = build('youtube', 'v3', developerKey='api_key')
     request = youtube.channels().list(
         part = 'contentDetails, snippet, statistics',
         id = channel_id)
