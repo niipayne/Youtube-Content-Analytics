@@ -2,7 +2,7 @@ import re
 from datetime import timedelta
 from googleapiclient.discovery import build
 
-youtube = build('youtube', 'v3', developerKey='AIzaSyAyh0L1ib80S1ezQs-onDhAsvH1ZDDUjoI')
+youtube = build('youtube', 'v3', developerKey='api_key')
 
 hours_pattern = re.compile(r'(\d+)H')
 minutes_pattern = re.compile(r'(\d+)M')
